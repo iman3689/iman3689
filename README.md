@@ -1,6 +1,6 @@
 
 - **Name**: Iman Wang
-- **Email**: blacksky030689@gmail.com  
+- **Email**: iman.wang36@gmail.com
 - **Programming**: Python 🐍｜Java ☕｜SQL 🗄  
 - **Languages**: Traditional Chinese (Native) 🇹🇼｜English 🌍  
 
